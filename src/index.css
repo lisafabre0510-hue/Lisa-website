@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@0,300;0,400;1,300;1,400&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Epilogue", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-mono: "JetBrains Mono", SFMono-Regular, Consolas, monospace;
+
+  --color-brand-accent: #D4A373;
+  --color-brand-accent-hover: #c49363;
+  --color-brand-dark: #1A1A1A;
+  --color-brand-border: #E0E0DE;
+  --color-brand-bg: #F4F4F2;
+  --color-brand-surface: #ffffff;
+  --color-brand-hover-surface: #F9F9F7;
+
+  --color-brand-red: #D4A373;
+  --color-brand-red-dark: #c49363;
+}
+
+/* Custom visual utilities for brutalist aesthetics */
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' src='http://www.w3.org/2000/svg' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F4F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+}
+
+.blend-difference {
+  mix-blend-mode: difference;
+}
+
+.blend-multiply {
+  mix-blend-mode: multiply;
+}

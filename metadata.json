@@ -1,0 +1,6 @@
+{
+  "name": "MODE_BRUT Avant-Garde",
+  "description": "An experimental brutalist high-fashion editorial archive and visual portfolio showcasing avant-garde collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
